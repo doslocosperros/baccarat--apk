@@ -15,4 +15,8 @@ Needs JDK 17+, Gradle 8.7+ and the Android SDK (platform 34, build-tools 34).
 
 APK: `app/build/outputs/apk/debug/app-debug.apk` (debug-signed, for sideloading).
 
-A prebuilt debug APK is at `baccarat.apk` in the repo root.
+Prebuilt APKs are not stored in Git. Download one from the repository's **Releases** page (push a `v*` tag to publish), or from the latest **Actions** run's artifacts.
+
+## Releases
+
+Binaries are not committed. Push a tag such as `v1.0.0` and the workflow attaches a debug-signed APK (sideload only) to a GitHub Release. For a Play Store build, add release signing, R8 and `targetSdk 36` first (see the vibe-course Module 7 recipe).

@@ -3,3 +3,9 @@ build/
 app/build/
 local.properties
 *.keystore
+
+# Binaries belong in GitHub Releases / CI artifacts, not in Git
+*.apk
+*.aab
+*.exe
+*.zip
